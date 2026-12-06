@@ -5,14 +5,14 @@ Yuhan Wu, Sam Wang, Renee Ngai, Alaina Cai
 
 ## Abstract: In several sentences, summarize your project (e.g., think of a Tweet).
 
-AMD is Globally, there is estimated about 196 million people with Age-related macular degeneration and the number is projected to reach 288 million by 2040. Early diagnosis can significantly help reduce risk of significant vision loss, but AMD can be tricky to diagnose early because it develops quietly before vision changes happen at a later state. For early detection, there are three main key signs of AMD, choroidal neovascularization (CNV), Drusen, and DME. 
+AMD is a retinal disease and is the leading cause of blindness in the world. Globally, there is estimated about 196 million people with Age-related macular degeneration and the number is projected to reach 288 million by 2040. Early diagnosis can significantly help reduce risk of significant vision loss, but AMD can be tricky to diagnose early because it develops quietly before vision changes happen at a later state. For early detection, there are three main key signs of AMD, choroidal neovascularization (CNV), Drusen, and DME. 
 
 ## Documentation:
 
 ## Introduction: 
 What is the problem? For example, what are you trying to solve? Describe the motivation.
 
-AMD is Globally, there is estimated about 196 million people with Age-related macular degeneration and the number is projected to reach 288 million by 2040. Early diagnosis can significantly help reduce risk of significant vision loss, but AMD can be tricky to diagnose early because it develops quietly before vision changes happen at a later state. For early detection, there are three main key signs of AMD, choroidal neovascularization (CNV), Drusen, and DME.  DME   Choroidal Neovascularization (CNV),  sight threatening condition where abnormal blood vessels grow under the retina. Drusen, another hallmark feature of AMD are tiny yellow deposit of fats and proteins that build up in a retina. 
+Age-related macular degeneration (AMD) is a   Globally, there is estimated about 196 million people with Age-related macular degeneration and the number is projected to reach 288 million by 2040. Early diagnosis can significantly help reduce risk of significant vision loss, but AMD can be tricky to diagnose early because it develops quietly before vision changes happen at a later state. For early detection, there are three main key signs of AMD, choroidal neovascularization (CNV), Drusen, and DME.  DME   Choroidal Neovascularization (CNV),  sight threatening condition where abnormal blood vessels grow under the retina. Drusen, another hallmark feature of AMD are tiny yellow deposit of fats and proteins that build up in a retina. 
 
 Why is this problem interesting? Is this problem helping us solve a bigger task in some way? Where would we find use cases for this problem?
 
