@@ -151,11 +151,11 @@ For limitations, this includes Information compression, where patch pooling redu
 
 ## Limitations and future work
 
-A major limitation is that average pooling in the baseline graph reduces spatial detail; the fixed grid does not explicitly encode retinal anatomy. Another limitation that can be addressed in the future is that class imbalance remains a challenge, especially for Drusen. Future directions include finer-grained graph representations, anisotropic message passing or superpixels, and alternative losses or class-balanced sampling.
+A major limitation is that average pooling in the baseline graph reduces spatial detail, because the fixed grid does not explicitly encode retinal anatomy. Another limitation that can be addressed in the future is that class imbalance remains a challenge, especially for Drusen class because it is the least prevalent across all four classes. Future directions include finer-grained graph representations, anisotropic message passing or super pixels, and alternative losses or class-balanced sampling that will possibly increase the accuracy of the GNN model as compared to the CNN model.
 
 ## Relevance to DATASCI 347 
 
-The project uses CNN and PCA, which is studied during the lecture and builds on the ideas of bias variance tradeoff, PCA dimensionality reduction, and how neural networks work, and extends on the neural network lecture to build GNN. The project also emphasizes the use of neural networks on image classification tasks to expand upon the image classification examples illustrated in the neural network lecture.
+The project uses CNN and PCA, which is widely studied during the lecture and builds on the ideas of bias variance tradeoff, PCA dimensionality reduction, and how neural networks work, and extends on the neural network lecture to build GNN models. The project also emphasizes the use of neural networks on image classification tasks to expand upon the image classification examples illustrated in the neural network lecture.
 
 
 ## Novelty of the project
