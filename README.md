@@ -35,7 +35,7 @@ Baba S, Pammi K, Priyank S. Retinal Disease Classification Using Custom CNN Mode
 Procedia Computer Science, Volume 235, 2024, Pages 3142-3152, ISSN 1877-0509, https://doi.org/10.1016/j.procs.2024.04.297.
 ### GNN / GCN
 
-Open [`notebooks/datasci-347-gnnproject-four-class.ipynb`](notebooks/datasci-347-gnnproject-four-class.ipynb) and run the graph-model sections after the imports and dataset setup. The described graph representation partitions each OCT scan into 64 regions (16-by-16 patches), uses region features and spatial adjacency, and trains a GCN with PyTorch Geometric. This notebook is the project notebook containing the GNN experiment; it may also contain earlier data/model work. Install the PyTorch/PyG versions compatible with your runtime before running those cells. The graph experiments can require substantial memory and runtime, so use a GPU runtime where possible.
+Open [`notebooks/datasci-347-gnnproject-four-class.ipynb`](notebooks/datasci-347-gnnproject%20(1).ipynb) and run the graph-model sections after the imports and dataset setup. The described graph representation partitions each OCT scan into 64 regions (16-by-16 patches), uses region features and spatial adjacency, and trains a GCN with PyTorch Geometric. This notebook is the project notebook containing the GNN experiment; it may also contain earlier data/model work. Install the PyTorch/PyG versions compatible with your runtime before running those cells. The graph experiments can require substantial memory and runtime, so use a GPU runtime where possible.
 
 
 ## Title: A Neural Network Model Comparison: Choroidal Neovascularization (CNV) and Age-related Macular Degeneration (AMD) Detection via CNN and GNN 
