@@ -31,8 +31,6 @@ Open [`notebooks/OCTMNIST_EDA_final.ipynb`](notebooks/OCTMNIST_EDA_final.ipynb) 
 
 Open [`notebooks/datasci-347-cnn-test.ipynb`](notebooks/datasci-347-cnn-test.ipynb) and run all cells in order. The notebook downloads the dataset, preprocesses grayscale scans, trains and evaluates the CNN, and reports performance metrics. Additional CNN experiments are in `notebooks/datasci347-cnn-128 (1).ipynb` and the root-level `datasci-347-cnn-final (1).ipynb`. Use a GPU for practical training times. To reproduce a particular reported result, use the notebook and configuration corresponding to that experiment; runtimes, package versions, and random seeds can affect results.
 
-Baba S, Pammi K, Priyank S. Retinal Disease Classification Using Custom CNN Model From OCT Images,
-Procedia Computer Science, Volume 235, 2024, Pages 3142-3152, ISSN 1877-0509, https://doi.org/10.1016/j.procs.2024.04.297.
 ### GNN / GCN
 
 Open [`notebooks/datasci-347-gnnproject-four-class.ipynb`](notebooks/datasci-347-gnnproject%20(1).ipynb) and run the graph-model sections after the imports and dataset setup. The described graph representation partitions each OCT scan into 64 regions (16-by-16 patches), uses region features and spatial adjacency, and trains a GCN with PyTorch Geometric. This notebook is the project notebook containing the GNN experiment; it may also contain earlier data/model work. Install the PyTorch/PyG versions compatible with your runtime before running those cells. The graph experiments can require substantial memory and runtime, so use a GPU runtime where possible.
