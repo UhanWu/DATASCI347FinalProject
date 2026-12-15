@@ -85,10 +85,10 @@ Throughout this project, we have tested and compared the results of GNN vs. CNN 
 
 ![CNN](figures/Screenshot%202026-12-10%20234823.png)
 
-## CNN Results:
+# CNN Results:
 For the CNN classification, the CNV and normal on the test set has a high accuracy at 100% for CNV, 96.4% for normal, and 79.6% for DME. The test accuracy is lowest at 46.0% for drusen. For the validation vs. test set comparison, the validation set has a higher accuracy and Macro F1 score for than the test set. The accuracy for the validation set for the best epoch is 96.4%, while the test accuracy is 80%. Overall, the validation set has a higher accuracy and Macro F1 score compared to the test set, showing that there is some overfitting in the CNN model, causing it to be less generalizable to test data due to the model overfitting and requires hyperparameter tuning to prevent overfitting. The CNN Loss, Accuracy, and Macro F1 score was also evaluated, and the training and validation performance improved over 25 epochs. The final checkpoint was selected at epoch 23. Hyperparameter tuning was done to evaluate validation accuracy across weighted, soft weighted, and unweighted CNN from alpha = 0.25 to alpha = 1. Validation accuracy varies by only 0.76 percentage points across all configurations.  The highest reported validation accuracy occurs at 𝛼 = 0.75, but only marginally exceeds the alternatives.
 
-## GNN Diagnostics: 
+# GNN Diagnostics: 
 
 For GNN, nodes were constructed through partitioning each 128 × 128 image into 64 nonoverlapping 16 × 16 pixel regions. Node features were constructed through average-pooling each patch to an 8 × 8 array and flattening the array and append two normalized centroid coordinates. 
 66 features per node. Edges connect horizontally and vertically adjacent regions. 
@@ -100,7 +100,7 @@ Diagnostics evaluate representation properties, not classification performance.
 
 ![CNN](figures/Screenshot%202026-12-11%20000644.png)
 
-## Plain GNN: 
+# Plain GNN: 
 For the plain GNN composed of 8x8 grid of 16x16-pixel patches, three GCN layers with a hidden dimension of 64, plain cross-entropy, the model predicts almost every image as CNV or Normal, the two largest classes and getsets 0 of 250 Drusen and 10 of 250 DME right; they are 8% and 10% of the training images
 74.3% test accuracy (743/1000), up from 47.8% for the plain GNN. DME recall increased from 4.0% to 85.2%. Drusen increased from 0% to 44.0%, but remains the lowest among the four classes, often mistaken for CNV or Normal. 47.8% test accuracy; unweighted GNN exhibits poor minority-class recall, particularly for Drusen and DME.
 
