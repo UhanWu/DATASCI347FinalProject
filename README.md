@@ -124,7 +124,7 @@ Graph construction, information preservation, and learning architecture remain i
 The effectiveness of graph-based learning depends not only on the model architecture, but also on how the underlying image structure is represented.
 
 Overall, the plain GNN had 47.8% test accuracy; unweighted GCN exhibits poor minority-class recall, particularly for Drusen and DME. For the CNN, the mean test AUC 0.93. Drusen exhibits the weakest discrimination (AUC = 0.894, AP = 0.718), and the lowest class specific recall (44.0%). CNN have a higher test accuracy for CNV, Drusen, and Normal compared with GNN, with GNN having a higher accuracy for DME
-CNN have higher bias and lower variance, while GNN is more flexible have higher variance and lower bias  
+CNN have higher bias and lower variance, while GNN is more flexible have higher variance and lower bias. Our recorded CNN accuracy and F1 score was overall similar to the Baba et. al. paper with an accuracy of around 88%, but since GNNs are not as widely studied for retina OCT images classification, the results are comparable to previous studies such as the Wisely et. al. 2024 paper on deep learning and OCT image classification, but more research on GNN is warranted for more replicable results. 
 
 Class weighting and architectural modifications improve GCN test accuracy from 47.8% to 74.3%, primarily through improved recognition of underrepresented classes.
 Average pooling reduces the effective pixel resolution of the baseline graph from 128 × 128 to 64 × 64, potentially obscuring subtle retinal abnormalities.
